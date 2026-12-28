@@ -1,0 +1,4 @@
+interface:
+  display_name: "即梦中文提示词"
+  short_description: "为即梦视频生成、延长、编辑和白模渲染编写可直接使用的中文提示词"
+  default_prompt: "使用 $seedance-prompt-zh，将我的创意整理成可直接粘贴到即梦的中文视频提示词。"
